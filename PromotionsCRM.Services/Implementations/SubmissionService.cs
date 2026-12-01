@@ -1,6 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using PromotionsCRM.Common.Enums;
-using PromotionsCRM.Data.Models;
 using PromotionsCRM.Data.Repository.Contracts;
 using PromotionsCRM.Services.DTOs.Submission.Request;
 using PromotionsCRM.Services.DTOs.Submission.Response;

@@ -30,6 +30,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DTOs", "DTOs", "{04010F27-B
 		PromotionsCRM.Services.DTOs\Submission\Response\PagedResponseDto.cs = PromotionsCRM.Services.DTOs\Submission\Response\PagedResponseDto.cs
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{27FAFDD4-B828-40A1-BD4F-F37A929913EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PromotionsCRM.Services.Tests", "PromotionsCRM.Services.Tests\PromotionsCRM.Services.Tests.csproj", "{5FAAD083-F5C4-4990-9DEE-1E79152A50AF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -64,6 +68,10 @@ Global
 		{0B5D6557-480A-41D9-AE25-73D2C128A5C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0B5D6557-480A-41D9-AE25-73D2C128A5C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0B5D6557-480A-41D9-AE25-73D2C128A5C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FAAD083-F5C4-4990-9DEE-1E79152A50AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FAAD083-F5C4-4990-9DEE-1E79152A50AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FAAD083-F5C4-4990-9DEE-1E79152A50AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FAAD083-F5C4-4990-9DEE-1E79152A50AF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -77,6 +85,7 @@ Global
 		{F112AB77-C007-46B9-9FD3-FA4C1A599362} = {67F2916D-C28C-454B-8D7E-F8412963E867}
 		{0B5D6557-480A-41D9-AE25-73D2C128A5C7} = {E77C9020-746E-426F-A7D4-1B67F2137E5C}
 		{04010F27-B9CB-4781-9AE9-5CC09B910E3F} = {274FD93B-F827-44E2-8FA9-CC51410374D6}
+		{5FAAD083-F5C4-4990-9DEE-1E79152A50AF} = {27FAFDD4-B828-40A1-BD4F-F37A929913EF}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {98F30C24-4E30-48D8-868B-7BD3E4400B74}
