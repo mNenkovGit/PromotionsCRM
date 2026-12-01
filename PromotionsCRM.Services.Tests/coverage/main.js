@@ -218,7 +218,7 @@ var assemblies = [
       { "name": "PromotionsCRM.Services.Implementations.ProductService", "rp": "PromotionsCRM.Services_ProductService.html", "cl": 24, "ucl": 0, "cal": 24, "tl": 47, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PromotionsCRM.Services.Implementations.PromotionService", "rp": "PromotionsCRM.Services_PromotionService.html", "cl": 134, "ucl": 22, "cal": 156, "tl": 218, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PromotionsCRM.Services.Implementations.SubmissionService", "rp": "PromotionsCRM.Services_SubmissionService.html", "cl": 96, "ucl": 11, "cal": 107, "tl": 151, "cb": 15, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.Implementations.UserManagementService", "rp": "PromotionsCRM.Services_UserManagementService.html", "cl": 0, "ucl": 77, "cal": 77, "tl": 140, "cb": 0, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "PromotionsCRM.Services.Implementations.UserManagementService", "rp": "PromotionsCRM.Services_UserManagementService.html", "cl": 54, "ucl": 23, "cal": 77, "tl": 140, "cb": 18, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
     ]},
 ];
 
@@ -227,29 +227,9 @@ var metrics = [{ "name": "Crap Score", "abbreviation": "crp", "explanationUrl": 
 var historicCoverageExecutionTimes = [];
 
 var riskHotspotMetrics = [
-      { "name": "Crap Score", "explanationUrl": "https://googletesting.blogspot.de/2011/02/this-code-is-crap.html" },
-      { "name": "Cyclomatic complexity", "explanationUrl": "https://en.wikipedia.org/wiki/Cyclomatic_complexity" },
 ];
 
 var riskHotspots = [
-  {
-    "assembly": "PromotionsCRM.Services", "class": "PromotionsCRM.Services.Implementations.UserManagementService", "reportPath": "PromotionsCRM.Services_UserManagementService.html", "methodName": "AssignRoleAsync()", "methodShortName": "AssignRoleAsync()", "fileIndex": 0, "line": 28,
-    "metrics": [
-      { "value": 72, "exceeded": true },
-      { "value": 8, "exceeded": false },
-    ]},
-  {
-    "assembly": "PromotionsCRM.Services", "class": "PromotionsCRM.Services.Implementations.UserManagementService", "reportPath": "PromotionsCRM.Services_UserManagementService.html", "methodName": "RemoveRoleAsync()", "methodShortName": "RemoveRoleAsync()", "fileIndex": 0, "line": 108,
-    "metrics": [
-      { "value": 72, "exceeded": true },
-      { "value": 8, "exceeded": false },
-    ]},
-  {
-    "assembly": "PromotionsCRM.Services", "class": "PromotionsCRM.Services.Implementations.UserManagementService", "reportPath": "PromotionsCRM.Services_UserManagementService.html", "methodName": "DeleteUserAsync()", "methodShortName": "DeleteUserAsync()", "fileIndex": 0, "line": 61,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
-    ]},
 ];
 
 var branchCoverageAvailable = true;
