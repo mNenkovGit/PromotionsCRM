@@ -45,6 +45,11 @@ namespace PromotionsCRM.Web.Controllers
                 })
                 .ToList();
 
+            if (Request.Headers["X-Requested-With"] == "XMLHttpRequest")
+            {
+                return PartialView("_CampaignCardsPartial", allCampaignsViewModel);
+            }
+
             return View(allCampaignsViewModel);
         }
 
