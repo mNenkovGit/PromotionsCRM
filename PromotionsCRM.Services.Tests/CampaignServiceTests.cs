@@ -8,6 +8,7 @@ using PromotionsCRM.Services.Implementations;
 
 namespace PromotionsCRM.Services.Tests
 {
+    [TestFixture]
     public class CampaignServiceTests
     {
         [Test]
