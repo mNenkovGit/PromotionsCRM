@@ -26,7 +26,10 @@ namespace PromotionsCRM.Services.Implementations
         {
             var today = DateTime.Today;
             return await _promotionRepository.AllAsNoTracking()
-                .Where(p => p.Id == promotionId && p.StartDate <= today && p.EndDate >= today)
+                .Where(p => p.Id == promotionId && 
+                p.StartDate <= today && p.EndDate >= today &&
+                p.Products.Any() && 
+                p.PromotionsCountries.Any())
                 .Select(p => new CampaignDetailsResponseDto
                 {
                     Id = p.Id,
@@ -57,7 +60,10 @@ namespace PromotionsCRM.Services.Implementations
             }
 
             return await query
-                .Where(p => p.StartDate <= today && p.EndDate >= today)
+                .Where(p => p.StartDate <= today && 
+                p.EndDate >= today &&
+                p.Products.Any() && 
+                p.PromotionsCountries.Any())
                 .Select(p => new ActiveCampaignResponseDto
                 {
                     Id = p.Id,
@@ -82,7 +88,10 @@ namespace PromotionsCRM.Services.Implementations
             var today = DateTime.Today;
 
             return await _promotionRepository.AllAsNoTracking()
-                 .Where(p => p.Id == promotionId && p.StartDate <= today && p.EndDate >= today)
+                 .Where(p => p.Id == promotionId && 
+                 p.StartDate <= today && p.EndDate >= today &&
+                 p.Products.Any() && 
+                 p.PromotionsCountries.Any())
                  .Select(p => new CampaignRegistrationFormResponseDto()
                  {
                      PromotionId = p.Id,
