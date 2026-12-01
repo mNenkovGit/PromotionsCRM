@@ -211,88 +211,14 @@ for (i = 0, l = charts.length; i < l; i++) {
 
 var assemblies = [
   {
-    "name": "PromotionsCRM.Data",
-    "classes": [
-      { "name": "PromotionsCRM.Data.ClientConfiguration", "rp": "PromotionsCRM.Data_ClientConfiguration.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.CountryConfiguration", "rp": "PromotionsCRM.Data_CountryConfiguration.html", "cl": 0, "ucl": 34, "cal": 34, "tl": 45, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.CustomerConfiguration", "rp": "PromotionsCRM.Data_CustomerConfiguration.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 20, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.ProductConfiguration", "rp": "PromotionsCRM.Data_ProductConfiguration.html", "cl": 0, "ucl": 26, "cal": 26, "tl": 37, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.PromotionConfiguration", "rp": "PromotionsCRM.Data_PromotionConfiguration.html", "cl": 0, "ucl": 23, "cal": 23, "tl": 35, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.PromotionCountryConfiguration", "rp": "PromotionsCRM.Data_PromotionCountryConfiguration.html", "cl": 0, "ucl": 33, "cal": 33, "tl": 46, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.PromotionsCrmDbContext", "rp": "PromotionsCRM.Data_PromotionsCrmDbContext.html", "cl": 0, "ucl": 14, "cal": 14, "tl": 29, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Common.BaseRepository<T>", "rp": "PromotionsCRM.Data_BaseRepository_1.html", "cl": 0, "ucl": 44, "cal": 44, "tl": 82, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Implementations.ClientRepository", "rp": "PromotionsCRM.Data_ClientRepository.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Implementations.CountryRepository", "rp": "PromotionsCRM.Data_CountryRepository.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Implementations.CustomerRepository", "rp": "PromotionsCRM.Data_CustomerRepository.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Implementations.ProductRepository", "rp": "PromotionsCRM.Data_ProductRepository.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Implementations.PromotionRepository", "rp": "PromotionsCRM.Data_PromotionRepository.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Repository.Implementations.SubmissionRepository", "rp": "PromotionsCRM.Data_SubmissionRepository.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Seeding.IdentitySeeder", "rp": "PromotionsCRM.Data_IdentitySeeder.html", "cl": 0, "ucl": 44, "cal": 44, "tl": 75, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.SubmissionConfiguration", "rp": "PromotionsCRM.Data_SubmissionConfiguration.html", "cl": 0, "ucl": 24, "cal": 24, "tl": 38, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.AddIdentity", "rp": "PromotionsCRM.Data_AddIdentity.html", "cl": 0, "ucl": 1558, "cal": 1558, "tl": 1649, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.ConsequetiveMigration", "rp": "PromotionsCRM.Data_ConsequetiveMigration.html", "cl": 0, "ucl": 803, "cal": 803, "tl": 878, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.IncreaseClientWebsiteLength", "rp": "PromotionsCRM.Data_IncreaseClientWebsiteLength.html", "cl": 0, "ucl": 1153, "cal": 1153, "tl": 1213, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.InitialCreate", "rp": "PromotionsCRM.Data_InitialCreate.html", "cl": 0, "ucl": 609, "cal": 609, "tl": 692, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.insertdataforproductsandcountries", "rp": "PromotionsCRM.Data_insertdataforproductsandcountries.html", "cl": 0, "ucl": 1228, "cal": 1228, "tl": 1339, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.NewSeedOfPromotions", "rp": "PromotionsCRM.Data_NewSeedOfPromotions.html", "cl": 0, "ucl": 707, "cal": 707, "tl": 771, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.promotioncountrycascade", "rp": "PromotionsCRM.Data_promotioncountrycascade.html", "cl": 0, "ucl": 1009, "cal": 1009, "tl": 1073, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.PromotionsCrmDbContextModelSnapshot", "rp": "PromotionsCRM.Data_PromotionsCrmDbContextModelSnapshot.html", "cl": 0, "ucl": 1330, "cal": 1330, "tl": 1381, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.ReplaceUserWithProcessedBy", "rp": "PromotionsCRM.Data_ReplaceUserWithProcessedBy.html", "cl": 0, "ucl": 1521, "cal": 1521, "tl": 1623, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.SeedClients", "rp": "PromotionsCRM.Data_SeedClients.html", "cl": 0, "ucl": 585, "cal": 585, "tl": 649, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.SeedCountries", "rp": "PromotionsCRM.Data_SeedCountries.html", "cl": 0, "ucl": 685, "cal": 685, "tl": 776, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.SeedMorePromotions", "rp": "PromotionsCRM.Data_SeedMorePromotions.html", "cl": 0, "ucl": 714, "cal": 714, "tl": 784, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.SeedPromotions", "rp": "PromotionsCRM.Data_SeedPromotions.html", "cl": 0, "ucl": 611, "cal": 611, "tl": 675, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Migrations.seedsubmissions", "rp": "PromotionsCRM.Data_seedsubmissions.html", "cl": 0, "ucl": 1220, "cal": 1220, "tl": 1297, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-    ]},
-  {
-    "name": "PromotionsCRM.Data.Models",
-    "classes": [
-      { "name": "PromotionsCRM.Data.Models.Client", "rp": "PromotionsCRM.Data.Models_Client.html", "cl": 6, "ucl": 4, "cal": 10, "tl": 40, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Models.Country", "rp": "PromotionsCRM.Data.Models_Country.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 21, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Models.Customer", "rp": "PromotionsCRM.Data.Models_Customer.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 38, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Models.Product", "rp": "PromotionsCRM.Data.Models_Product.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Models.Promotion", "rp": "PromotionsCRM.Data.Models_Promotion.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 35, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Models.PromotionCountry", "rp": "PromotionsCRM.Data.Models_PromotionCountry.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Data.Models.Submission", "rp": "PromotionsCRM.Data.Models_Submission.html", "cl": 13, "ucl": 0, "cal": 13, "tl": 40, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-    ]},
-  {
     "name": "PromotionsCRM.Services",
     "classes": [
       { "name": "PromotionsCRM.Services.Implementations.CampaignService", "rp": "PromotionsCRM.Services_CampaignService.html", "cl": 112, "ucl": 3, "cal": 115, "tl": 155, "cb": 3, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PromotionsCRM.Services.Implementations.ClientService", "rp": "PromotionsCRM.Services_ClientService.html", "cl": 0, "ucl": 101, "cal": 101, "tl": 139, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PromotionsCRM.Services.Implementations.ProductService", "rp": "PromotionsCRM.Services_ProductService.html", "cl": 0, "ucl": 24, "cal": 24, "tl": 47, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.Implementations.PromotionService", "rp": "PromotionsCRM.Services_PromotionService.html", "cl": 0, "ucl": 156, "cal": 156, "tl": 218, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "PromotionsCRM.Services.Implementations.PromotionService", "rp": "PromotionsCRM.Services_PromotionService.html", "cl": 134, "ucl": 22, "cal": 156, "tl": 218, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PromotionsCRM.Services.Implementations.SubmissionService", "rp": "PromotionsCRM.Services_SubmissionService.html", "cl": 96, "ucl": 11, "cal": 107, "tl": 151, "cb": 15, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PromotionsCRM.Services.Implementations.UserManagementService", "rp": "PromotionsCRM.Services_UserManagementService.html", "cl": 0, "ucl": 77, "cal": 77, "tl": 140, "cb": 0, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-    ]},
-  {
-    "name": "PromotionsCRM.Services.DTOs",
-    "classes": [
-      { "name": "PromotionsCRM.Services.DTOs.Campaign.Request.CampaignRegistrationRequestDto", "rp": "PromotionsCRM.Services.DTOs_CampaignRegistrationRequestDto.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Campaign.Response.ActiveCampaignResponseDto", "rp": "PromotionsCRM.Services.DTOs_ActiveCampaignResponseDto.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Campaign.Response.CampaignDetailsResponseDto", "rp": "PromotionsCRM.Services.DTOs_CampaignDetailsResponseDto.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Campaign.Response.CampaignRegistrationFormResponseDto", "rp": "PromotionsCRM.Services.DTOs_CampaignRegistrationFormResponseDto.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Campaign.Response.ProductResponseDto", "rp": "PromotionsCRM.Services.DTOs_ProductResponseDto.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Client.Request.EditClientRequestData", "rp": "PromotionsCRM.Services.DTOs_EditClientRequestData.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Client.Response.ClientDetailsResponseDto", "rp": "PromotionsCRM.Services.DTOs_ClientDetailsResponseDto.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Client.Response.ClientForEditResponseDto", "rp": "PromotionsCRM.Services.DTOs_ClientForEditResponseDto.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Client.Response.ClientPromotionResponseDto", "rp": "PromotionsCRM.Services.DTOs_ClientPromotionResponseDto.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Client.Response.ClientResponseDto", "rp": "PromotionsCRM.Services.DTOs_ClientResponseDto.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Client.Response.CountryResponseDto", "rp": "PromotionsCRM.Services.DTOs_CountryResponseDto.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Product.Request.CreateProductRequestDto", "rp": "PromotionsCRM.Services.DTOs_CreateProductRequestDto.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Promotion.Request.CreatePromotionRequestDto", "rp": "PromotionsCRM.Services.DTOs_CreatePromotionRequestDto.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Promotion.Request.EditPromotionRequestDto", "rp": "PromotionsCRM.Services.DTOs_EditPromotionRequestDto.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Promotion.Response.PromotionDetailsResponseDto", "rp": "PromotionsCRM.Services.DTOs_PromotionDetailsResponseDto.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Promotion.Response.PromotionForDeleteResponseDto", "rp": "PromotionsCRM.Services.DTOs_PromotionForDeleteResponseDto.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Promotion.Response.PromotionForEditResponseDto", "rp": "PromotionsCRM.Services.DTOs_PromotionForEditResponseDto.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Promotion.Response.PromotionListItemResponseDto", "rp": "PromotionsCRM.Services.DTOs_PromotionListItemResponseDto.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 21, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Submission.Request.SubmissionFilterRequestDto", "rp": "PromotionsCRM.Services.DTOs_SubmissionFilterRequestDto.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Submission.Response.PagedResponseDto<T>", "rp": "PromotionsCRM.Services.DTOs_PagedResponseDto_1.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Submission.Response.PromotionsResponseDto", "rp": "PromotionsCRM.Services.DTOs_PromotionsResponseDto.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Submission.Response.SubmissionDetailsResponseDto", "rp": "PromotionsCRM.Services.DTOs_SubmissionDetailsResponseDto.html", "cl": 17, "ucl": 0, "cal": 17, "tl": 41, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.Submission.Response.SubmissionListItemResponseDto", "rp": "PromotionsCRM.Services.DTOs_SubmissionListItemResponseDto.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 24, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.UserManagement.Request.UserRoleRequestDto", "rp": "PromotionsCRM.Services.DTOs_UserRoleRequestDto.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "PromotionsCRM.Services.DTOs.UserManagement.Response.UserResponseDto", "rp": "PromotionsCRM.Services.DTOs_UserResponseDto.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
     ]},
 ];
 
@@ -307,12 +233,6 @@ var riskHotspotMetrics = [
 
 var riskHotspots = [
   {
-    "assembly": "PromotionsCRM.Data", "class": "PromotionsCRM.Data.Seeding.IdentitySeeder", "reportPath": "PromotionsCRM.Data_IdentitySeeder.html", "methodName": "SeedUserWithRoleAsync()", "methodShortName": "SeedUserWithRoleAsync()", "fileIndex": 0, "line": 38,
-    "metrics": [
-      { "value": 72, "exceeded": true },
-      { "value": 8, "exceeded": false },
-    ]},
-  {
     "assembly": "PromotionsCRM.Services", "class": "PromotionsCRM.Services.Implementations.UserManagementService", "reportPath": "PromotionsCRM.Services_UserManagementService.html", "methodName": "AssignRoleAsync()", "methodShortName": "AssignRoleAsync()", "fileIndex": 0, "line": 28,
     "metrics": [
       { "value": 72, "exceeded": true },
@@ -323,12 +243,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
-    ]},
-  {
-    "assembly": "PromotionsCRM.Data", "class": "PromotionsCRM.Data.Seeding.IdentitySeeder", "reportPath": "PromotionsCRM.Data_IdentitySeeder.html", "methodName": "SeedRolesAsync()", "methodShortName": "SeedRolesAsync()", "fileIndex": 0, "line": 15,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
     ]},
   {
     "assembly": "PromotionsCRM.Services", "class": "PromotionsCRM.Services.Implementations.UserManagementService", "reportPath": "PromotionsCRM.Services_UserManagementService.html", "methodName": "DeleteUserAsync()", "methodShortName": "DeleteUserAsync()", "fileIndex": 0, "line": 61,
