@@ -21,6 +21,7 @@ The application has two parts:
   - The purchase date picker is limited to the promotion period
   - Returning customers are recognized by their email address; their existing data is not changed
   - Confirmation page after a successful registration
+  - Live search that filters the offers as you type, without reloading the page (AJAX)
 
 ### Staff part (login required)
 
@@ -213,6 +214,7 @@ reportgenerator -reports:"**\*.cobertura.xml" -targetdir:"coverage" -reporttypes
 - Bootstrap 5 with a custom theme
 - JavaScript
 - NUnit, Moq and MockQueryable for unit testing
+- AJAX (Fetch API) for live search on the public offers page
 
 ## Setup Instructions
 
