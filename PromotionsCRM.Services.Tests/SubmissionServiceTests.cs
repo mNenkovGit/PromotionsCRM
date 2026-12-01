@@ -383,7 +383,7 @@ namespace PromotionsCRM.Services.Tests
             var result = await service.GetSubmissionDetailsAsync(1);
 
             Assert.That(result!.ProcessedByEmail, Is.EqualTo("staff@promotionscrm.com"));
-            Assert.That(result.AllowedNextStatuses, Is.Empty);   // Valid е краен статус
+            Assert.That(result.AllowedNextStatuses, Is.Empty);  
 }
     }
 }
